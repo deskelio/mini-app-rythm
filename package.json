@@ -30,7 +30,8 @@
         "./mini-app.json": "./mini-app.json"
     },
     "scripts": {
-        "build": "vite build && tsc"
+        "build": "vite build && tsc",
+        "build:marketplace": "vite build --config vite.marketplace.config.ts && node marketplace/package.mjs"
     },
     "peerDependencies": {
         "react": "^19.2.0",
@@ -59,7 +60,9 @@
         "vite": "^8.3.5",
         "@types/howler": "^2.2.13",
         "@types/three": "^0.187.0",
-        "@types/culori": "^4.0.1"
+        "@types/culori": "^4.0.1",
+        "tailwindcss": "^4.3.3",
+        "@tailwindcss/vite": "^4.3.3"
     },
     "packageManager": "pnpm@12.15.0"
 }

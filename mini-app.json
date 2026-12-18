@@ -4,5 +4,6 @@
         "en": "Rythm"
     },
     "package": "@deskelio/mini-app-rythm",
-    "sdkVersion": "^0.1.0"
+    "sdkVersion": "^0.1.0",
+    "runtime": "sandboxed-html-v1"
 }

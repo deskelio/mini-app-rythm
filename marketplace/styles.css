@@ -1,0 +1,9 @@
+@import "tailwindcss" source(none);
+@import "@deskelio/ui/theme.css";
+@source "../src";
+@source "../node_modules/@deskelio/ui/dist";
+
+@layer base {
+    body { @apply m-0 bg-theme-page font-mono; }
+    #root { @apply h-dvh; }
+}
