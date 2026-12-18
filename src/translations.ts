@@ -1,4 +1,4 @@
-import type { MiniAppTranslationLoader } from '@deskelio/mini-app-sdk'
+import type { MiniAppTranslationLoader } from '@deskelio/sdk'
 import en from './i18n/en.json'
 
 const english = { ...en };

@@ -1,4 +1,4 @@
-import type { MiniAppManifest } from '@deskelio/mini-app-sdk'
+import type { MiniAppManifest } from '@deskelio/sdk'
 import { LuAudioWaveform } from 'react-icons/lu'
 
 export default {
