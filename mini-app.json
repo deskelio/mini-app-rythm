@@ -5,5 +5,6 @@
     },
     "package": "@deskelio/mini-app-rythm",
     "sdkVersion": "^0.1.0",
-    "runtime": "sandboxed-html-v1"
+    "runtime": "sandboxed-html-v1",
+    "icon": "icon.svg"
 }

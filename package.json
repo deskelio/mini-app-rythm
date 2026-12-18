@@ -12,7 +12,8 @@
     },
     "files": [
         "dist",
-        "mini-app.json"
+        "mini-app.json",
+        "icon.svg"
     ],
     "exports": {
         ".": {
