@@ -1,0 +1,8 @@
+{
+    "id": "rythm",
+    "name": {
+        "en": "Rythm"
+    },
+    "package": "@deskelio/mini-app-rythm",
+    "sdkVersion": "^0.1.0"
+}
